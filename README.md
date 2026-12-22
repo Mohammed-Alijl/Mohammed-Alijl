@@ -2,11 +2,11 @@
 <!--                         HEADER / HERO SECTION                        -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mohammed%20Alajel&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171614,48:733319,100:EC6840&height=180&section=header&text=Mohammed%20Alajel&fontSize=42&fontColor=F1EBDF&animation=twinkling&fontAlignY=32" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=%F0%9F%9A%80+Back-End+Developer+%7C+Laravel+Artisan;%F0%9F%92%A1+Building+scalable+web+solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=EC6840&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=%F0%9F%9A%80+Back-End+Developer+%7C+Laravel+Artisan;%F0%9F%92%A1+Building+scalable+web+solutions" alt="Typing SVG" />
   </a>
 </p>
 
@@ -53,7 +53,7 @@ motto: "Always learning new things"
 
 <p align="center">
   <a href="https://github.com/Mohammed-Alijl">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammed-Alijl&bg_color=0d1117&color=6C63FF&line=6C63FF&point=ffffff&area=true&area_color=6C63FF&hide_border=true" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohammed-Alijl&bg_color=171614&color=F1EBDF&line=EC6840&point=F1EBDF&area=true&area_color=EC6840&hide_border=true" alt="Contribution Graph" />
   </a>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
@@ -78,30 +78,31 @@ motto: "Always learning new things"
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammed-alajel" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-201B16?style=for-the-badge&logo=linkedin&logoColor=EC6840" alt="LinkedIn" />
   </a>
   <a href="mailto:moh.wa.2016@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-201B16?style=for-the-badge&logo=gmail&logoColor=EC6840" alt="Gmail" />
   </a>
   <a href="https://github.com/Mohammed-Alijl" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-201B16?style=for-the-badge&logo=github&logoColor=EC6840" alt="GitHub" />
   </a>
   <a href="https://flowcv.com/resume/lb547fsktm70" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-6C63FF?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/Resume-201B16?style=for-the-badge&logo=googledrive&logoColor=EC6840" alt="Resume" />
   </a>
   <a href="https://Mohammed-Alijl.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-A83C1E?style=for-the-badge&logo=google-chrome&logoColor=F1EBDF" alt="Portfolio" />
   </a>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&quoteColor=F1EBDF&authorColor=EC6840&backgroundColor=171614&symbolColor=EC6840" alt="Random Dev Quote" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                              FOOTER                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171614,48:733319,100:EC6840&height=120&section=footer" />
+
