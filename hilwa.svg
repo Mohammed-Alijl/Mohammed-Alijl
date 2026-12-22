@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="176" viewBox="0 0 406 176" font-family="Arial,sans-serif" fill="#f1ebdf"><defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#302018"/><stop offset="1" stop-color="#191715"/></linearGradient></defs>
+ <rect x="4.5" y="5.5" width="397" height="165" rx="16" fill="url(#bg)" stroke="#67402b"/>
+ <g transform="translate(27 30)" color="#ff885a"><path d="M4 10h24l2 20H2z M10 14V8a6 6 0 0 1 12 0v6" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/></g>
+ <text x="75" y="39" font-family="monospace" font-weight="bold" font-size="12" letter-spacing="1.8" fill="#ff986e">E-COMMERCE</text>
+ <text x="74" y="71" font-weight="700" font-size="28">Hilwa</text>
+ <circle cx="358" cy="48" r="18" fill="#3c281f"/><path d="M351 55l14-14m-13 0h13v13" fill="none" stroke="#ff946b" stroke-width="2"/>
+ <path d="M28 88h350" stroke="#503325"/>
+ <text x="28" y="117" font-size="18" fill="#e7d9ca">An Arabic storefront and a dashboard<tspan x="28" dy="25">for tracking orders, sales and stock.</tspan></text></svg>

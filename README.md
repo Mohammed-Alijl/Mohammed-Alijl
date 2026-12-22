@@ -14,13 +14,24 @@
 <!--                            ABOUT ME                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-<img src="./about.svg" width="100%" alt="About me — From Gaza, Palestine.">
+<p align="center"><img src="./about.svg" width="100%" alt="About me — From Gaza, Palestine."></p>
 
-I’m **Mohammed Alajel**, a full-stack developer who builds online stores and business software with **Laravel** and **React**.
+<h3 align="center">I’m Mohammed Alajel, a full-stack developer.</h3>
 
-For [Hilwa](https://mohammedalajel.me/en/work/hilwa/), I built an Arabic storefront and the dashboard the team uses to manage orders and stock. I also built [Lathe](https://mohammedalajel.me/en/work/lathe/), which turns a client interview into a project brief.
+<p align="center">I build online stores and business software with <strong>Laravel</strong> and <strong>React</strong>.</p>
 
-**Open to work** · [Portfolio](https://mohammedalajel.me/en/) · [بالعربية](https://mohammedalajel.me/) · [CV](https://mohammedalajel.me/Mohammed-Alajel-CV.pdf) · [Email](mailto:mohammed.alijl.dev@gmail.com)
+<p align="center">
+  <a href="https://mohammedalajel.me/en/work/hilwa/"><img src="./hilwa.svg" alt="Hilwa — An Arabic storefront and a dashboard for tracking orders, sales and stock."></a>
+  <a href="https://mohammedalajel.me/en/work/lathe/"><img src="./lathe.svg" alt="Lathe — A voice interview that turns a client’s answers into a project brief."></a>
+</p>
+
+<p align="center">
+  <img src="./available.svg" alt="Open to work">
+  <a href="https://mohammedalajel.me/en/"><img src="./portfolio.svg" alt="Portfolio ↗"></a>
+  <a href="https://mohammedalajel.me/"><img src="./arabic.svg" alt="بالعربية"></a>
+  <a href="https://mohammedalajel.me/Mohammed-Alajel-CV.pdf"><img src="./cv.svg" alt="CV ↓"></a>
+  <a href="mailto:mohammed.alijl.dev@gmail.com"><img src="./email.svg" alt="Email ↗"></a>
+</p>
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                            Contribution Graph\                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
