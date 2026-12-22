@@ -14,35 +14,13 @@
 <!--                            ABOUT ME                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
----
+<img src="./about.svg" width="100%" alt="About me — From Gaza, Palestine.">
 
-<h2 align="center">🧑‍💻 About Me</h2>
+I’m **Mohammed Alajel**, a full-stack developer who builds online stores and business software with **Laravel** and **React**.
 
-<table align="center" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td width="50%" valign="top">
+For [Hilwa](https://mohammedalajel.me/en/work/hilwa/), I built an Arabic storefront and the dashboard the team uses to manage orders and stock. I also built [Lathe](https://mohammedalajel.me/en/work/lathe/), which turns a client interview into a project brief.
 
-```yaml
-name: Mohammed Alajel
-role: Back-End Developer
-focus: PHP / Laravel
-education: Software Engineering
-open_to_work: true
-motto: "Always learning new things"
-```
-
-</td>
-<td width="50%" valign="top">
-
-- 🔭 Currently building **[EduCore-ERP](https://github.com/Mohammed-Alijl/EduCore-ERP)**
-- 🎓 Graduated **Software Engineering**
-- 💬 Ask me about **PHP · Laravel**
-- 📄 Check out my **[Resume](https://flowcv.com/resume/lb547fsktm70)**
-- 🌐 Visit my **[Portfolio](https://Mohammed-Alijl.github.io)**
-
-</td>
-</tr>
-</table>
+**Open to work** · [Portfolio](https://mohammedalajel.me/en/) · [بالعربية](https://mohammedalajel.me/) · [CV](https://mohammedalajel.me/Mohammed-Alajel-CV.pdf) · [Email](mailto:mohammed.alijl.dev@gmail.com)
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                            Contribution Graph\                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
