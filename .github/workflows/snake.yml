@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#201b16&color_dots=#f1ebdf,#f9c7a6,#f49665,#ec6840,#a83c1e
+            dist/github-snake-dark.svg?color_snake=#f1ebdf&color_dots=#231e1b,#61311e,#a83c1e,#ec6840,#ffac70
 
       - name: Push to GitHub
         uses: crazy-max/ghaction-github-pages@v3.1.0
@@ -35,3 +35,4 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
