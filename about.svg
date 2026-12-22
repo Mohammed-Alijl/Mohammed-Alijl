@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 166" width="880" height="166">
+<title>About me — From Gaza, Palestine.</title>
+<defs>
+<radialGradient id="sky" cx="86%" cy="108%" r="72%" gradientTransform="translate(0 -1.08) scale(1 2)">
+<stop stop-color="#853618"/><stop offset=".52" stop-color="#412417"/><stop offset="1" stop-color="#171614"/>
+</radialGradient>
+<clipPath id="edge"><rect width="880" height="166" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="880" height="166" fill="url(#sky)"/>
+<g stroke="#ff9c67" opacity=".32" stroke-width=".85" fill="none"><path d="M365 184 C555 90 684 240 910 2"/><path d="M371 184 C555 94 684 243 910 10"/><path d="M377 184 C555 98 684 246 910 18"/><path d="M383 184 C555 102 684 249 910 26"/><path d="M389 184 C555 106 684 252 910 34"/><path d="M395 184 C555 110 684 255 910 42"/><path d="M401 184 C555 114 684 258 910 50"/><path d="M407 184 C555 118 684 261 910 58"/><path d="M413 184 C555 122 684 264 910 66"/><path d="M419 184 C555 126 684 267 910 74"/><path d="M425 184 C555 130 684 270 910 82"/><path d="M431 184 C555 134 684 273 910 90"/><path d="M437 184 C555 138 684 276 910 98"/><path d="M443 184 C555 142 684 279 910 106"/><path d="M449 184 C555 146 684 282 910 114"/><path d="M455 184 C555 150 684 285 910 122"/><path d="M461 184 C555 154 684 288 910 130"/><path d="M467 184 C555 158 684 291 910 138"/></g>
+<path d="M407 172 C472 113 571 139 603 91 C632 47 576 43 589 82 S693 122 757 60" stroke="#ec6840" stroke-width="2.6" fill="none"/>
+<g transform="translate(686 8) rotate(19 70 70) scale(.70)">
+  <defs>
+    <linearGradient id="fold" x2="1" y2=".25">
+      <stop stop-color="#281b12" stop-opacity=".48"/>
+      <stop offset=".45" stop-color="#fff2cb" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#fff2cb" stop-opacity=".35"/>
+      <stop offset=".51" stop-color="#241609" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#21140a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="paper" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <path id="sail" d="M100 6 181 78 100 193 19 78Z"/>
+    <clipPath id="fabric"><use href="#sail"/></clipPath>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#sail" fill="#fae8c3" stroke="#fff0ce" stroke-width="8"/>
+    <g clip-path="url(#fabric)">
+      <g filter="url(#paper)">
+        <path fill="#101010" d="M18 6H182V193H18Z"/>
+        <path fill="#fff" d="M18 68.33H182V193H18Z"/>
+        <path fill="#008345" d="M18 130.67H182V193H18Z"/>
+        <path fill="#e4232b" d="M19 6 103 99.5 19 193Z"/>
+      </g>
+      <use href="#sail" fill="url(#fold)" opacity=".48"/>
+    </g>
+    <g stroke="#67401d" fill="none" stroke-width="2">
+      <use href="#sail"/>
+      <path opacity=".32" d="M100 5V194 M18 78 Q100 67 182 78"/>
+      <path opacity=".45" stroke="#e2b779" stroke-width="1.2" d="M101 5V194 M18 79 Q100 68 182 79"/>
+      <path stroke="#fff2ca" d="m95 68 10 10m0-10L95 78"/>
+    </g>
+  </g>
+</g>
+<path stroke="#ec6840" stroke-width="3" d="M40 53h34"/>
+<text x="88" y="59" fill="#ff946b" font-family="monospace" font-weight="bold" font-size="19" letter-spacing="3">ABOUT ME</text>
+<text x="38" y="115" font-family="Arial,sans-serif" font-weight="700" font-size="47" letter-spacing="-1.7" fill="#f1ebdf">From Gaza, Palestine<tspan fill="#ec6840">.</tspan></text>
+</g></svg>
